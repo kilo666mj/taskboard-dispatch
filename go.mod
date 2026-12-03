@@ -2,7 +2,7 @@ module go.michaelspost.com/taskboard-dispatch
 
 go 1.25.0
 
-require github.com/modelcontextprotocol/go-sdk v1.8.0
+require github.com/modelcontextprotocol/go-sdk v1.9.0
 
 require (
 	github.com/google/jsonschema-go v0.4.3 // indirect
